@@ -51,16 +51,22 @@ These insights can support operational improvements and performance optimization
 
 ---
 
-## 📷 Dashboard Preview
+## 📊 Business Questions & Analysis Themes
 
-### Dashboard Overview
-![Dashboard Overview](images/dashboard_overview.png)
+The dashboard was designed to answer key business and operational questions, including:
 
-### KPI Summary
-![KPI Summary](images/kpi_summary.png)
-
-### Regional Performance Analysis
-![Regional Analysis](images/regional_analysis.png)
+- How many calls are received by customer?
+- How satisfied are customers?
+- Who are the top 10 customers?
+- Which representatives handle the highest-value customers?
+- What are the call duration trends?
+- How busy was the call center in 2023?
+- What are the year-to-date (YTD) sales trends?
+- Which days of the week are busiest?
+- Is there a relationship between call duration and customer satisfaction?
+- Are additional staff needed during specific months?
+- Which customers generate high call volume but low purchases?
+- Which representatives may require customer satisfaction training?
 
 ---
 
